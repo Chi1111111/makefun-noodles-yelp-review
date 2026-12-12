@@ -11,4 +11,4 @@ writeFileSync(outPath, entry, "utf8");
 if (readFileSync(outPath, "utf8") !== entry) {
   throw new Error("entry.txt read-back mismatch");
 }
-console.log(entry); // noodles yelp review
+console.log(entry);
